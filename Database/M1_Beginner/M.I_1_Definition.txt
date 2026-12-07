@@ -1,0 +1,111 @@
+The most intrview common questions in SQL :
+
+* ACID PROPERTIES
+* CAP THEOREM
+* DISTINCT
+
+
+* ACID PROPERTIES :
+
+Responsbility	:
+		
+Atomicity		=	Transaction Manager
+Consistency		=	Application programmer
+Isolation		=	Concurrency Control Manager
+Durability		=	Recovery Manager
+
+Transactional DataBase Follows the ACID Properties :
+
+		A 	=	Atomicity
+
+				Entire transaction takes place at once,there is no midway,either success or failure
+				It is also called as Transaction Manager
+
+				Ex : Atm Transations
+				
+		C  	=	Consistency
+					
+				Data should be consistent before and after the transaction
+				It is also called as Application Manager
+				
+				For Example	:	A is sending 100 amount to B 
+				success = if the transaction success 100 debited in A and 100 is credited in B (Consistent)
+				failed 	= if the transaction failed 100 debited in A and 100 is not credited in B (In Consistent)
+				
+				success	= commit will happen
+				failure	= roll back will happen
+				
+		I 	=	Isolation 
+
+				multiple transaction will excute without impacting each other
+				It is also called as Concurrency Control Manager
+				
+				For Example :  A is writing the query , B is reading the query and C is Writing the query
+							   A,B,C are not impacting with each other
+				
+		D   =  Durability 
+
+				Durability came from presistence and committed delta log file
+				It is also called as Recovery Manager
+
+
+
+* CAP THEOREM
+
+CAP Theorem	:
+				There is no database as such which can provide all three properties at once
+				Only two can be achived
+
+C	=	Consistency
+A 	=	Avaliablity (DB can easily and quickly UP , It will not take too much time)
+P   = 	Partition tolerance (distibution)
+
+						     C
+					  MYSQL	    / \   Hbase,Mongo
+						   /   \
+						  A-----P
+
+					Cassandra,scyllaDB
+
+
+
+Consistency		=	Data should be consistent before and after the transaction
+					Data is the same across the cluster , So you can read data from any node and get same data
+
+Avaliablity		=	Cluster has Ability to access , even if a node goes down in the cluster 
+
+Partition		=	Cluster has Ability to function , even if there is a communication break between two node
+
+
+C A 	=	Structured Data Base
+A P 	=	Cassandra
+C P 	=	Mongo DB , HBase
+
+# Note
+(C P is top --> Mango tree)
+
+
+
+* DISTINCT
+
+Distinct 
+
+
+SELECT DISTINCT name  FROM car 
+SELECT DISTINCT price  FROM car
+
+
+/*
+Distinct for two attributes
+*/
+	
+SELECT DISTINCT name , price FROM car 
+
+SELECT DISTINCT * FROM tablename;
+
+/*
+# Note : We can't do like this 
+*/
+
+SELECT name DISTINCT FROM tablename
+

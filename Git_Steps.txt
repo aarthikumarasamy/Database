@@ -1,0 +1,30 @@
+After changes
+
+Step 1 : 
+		go to docker application
+		Run the ubunto docker (3631ad13582710a829b31d5364763f12677d7e902827e8b5312a898b36ace127) in 
+
+Step 2 : 
+		Go to visual studio code
+		docker ps -a ---> Check status up
+
+		 docker cp "C:\Users\Aarthi\OneDrive\Documents\Aarthi_Personnel\Database\" 3631ad135827:/workspace/Aarthi
+
+
+Step 3 :
+
+		Go to Powershell
+		
+		docker exec -it 3631ad135827 bash
+
+Step 4: 
+		You are inside the Docker 
+		root ://
+
+		enter this command 
+		
+		git remote set-url origin git@github.com:aarthikumarasamy/Database.git
+		
+		git add *	
+		git commit -m "messgare"
+		git push
