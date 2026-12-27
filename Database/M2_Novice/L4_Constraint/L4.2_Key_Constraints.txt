@@ -1,0 +1,45 @@
+1) Key_Contraint
+
+/*
+KEY CONSTRAINT :
+
+			Check the individual values in a column
+
+1) UNIQUE :
+
+			It doesn’t allow duplicates but allows null values.
+			Ex: This constraint is suitable for maintaining phone numbers, mailid, etc...
+			
+2) NOT NULL :
+
+			It doesn’t allow null values but allows duplicates.
+			Ex: EmpNames, CustNames, .....
+
+3) PRIMARY KEY :
+					Primary key is used to identify the unique record of a table
+					The Combination of not null and unique constraints		
+					It will not allow the Null and duplicate values 
+					We can have one primary key in table
+
+
+
+*) Note :
+			*) one Primay key should create in table
+			*) We can have multiple primary columns     PRIMARY KEY (Employee_ID, Project_ID) 
+			
+
+
+			PRIMARY KEY has two types :
+			
+				1)Simple :
+						If a Primary key Defined on a single column then it is known as Simple Primary key.
+				
+				2)Composite :
+						If a Primary key constraint defined on more than one column then it is known 
+						as Composite Primary Key.
+			
+						NOTE :
+						(Max numbers of columns in to a composite Primary key are 32 columns)
+						Composite Primary Key: primary key (custid,prodid,timeid)
+			
+*/

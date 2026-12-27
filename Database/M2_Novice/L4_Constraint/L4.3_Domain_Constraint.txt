@@ -1,0 +1,17 @@
+2) Domain Contraint
+
+/*
+DOMAIN constraints:
+					Checking the list of values in a column
+					
+					CHECK Has two operators
+					
+						1) BETWEEN : to define range
+						2) IN : to define list of values.
+											
+*/
+#Ex 1: create the above table along with below domain constraints:
+
+# rno should be between 1 and 60
+# course names are oracle, sql server and unix
+# Min fee is 5000 and max fee 10000

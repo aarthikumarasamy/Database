@@ -1,0 +1,16 @@
+3) Referential integrity constraint
+
+/*
+REFERENTIAL INTEGRITY CONSTRAINTS :
+									*)	Create the relationship between the two tables by using primary key of one table
+										and we can have foriegn key in other table.
+									*)	A table which contains primary key is considered as parent/Master/Base table.
+									*)	A table which contains foriegn key is known as child/Detailed/Derived table.
+
+
+REFERENCES:
+			we can use this keyword in the "creation of child table and to define foriegn key column".
+			
+			EX : create comp_dtls as parent table
+			EX : create prod_dtls as child table
+*/

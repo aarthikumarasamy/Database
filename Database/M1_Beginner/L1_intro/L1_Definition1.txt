@@ -1,0 +1,210 @@
+
+What is Data?
+	- Data are the raw facts which describes the properties of an entity.
+
+What is Database?
+	- Database is a place where we are storing the data in a systematic and organised matter.
+    - On a database we are performing the operations like "CRUD".
+	
+	  C R U D:
+	  C - CREATE / INSERT
+	  R - READ / RETRIEVE
+	  U - UPDATE / MODIFY
+	  D - DELET / DROP
+	
+	  eg : Gmail/Drive ---> it is limited
+	  CREATE AND UPDATE ---> user will give the date, the main difference is new user,
+	  DELETE ---> to remove the account permanently.
+
+What are the types of Database?
+    - There are mainly two types of database :
+	
+	- Relational Database ((RDBMS,Relational) SQL) and Non - Relational Database ((Non -Relational)NO SQL)
+	
+	1.Relational Database (RDBMS)(Relational):
+	  - Data is stored in table (rows and columns)
+	  - Used for SQL queries
+	  - It follows the relationship using Primary key and Foreign key
+	  
+	  eg: MYSQL, Postgre SQL, Oracle, SQL Server.
+    
+	2.NO SQL DataBase (Non-Relational):
+	  - Data not stored in the table format
+	  - Used for big data & high scalability
+	  
+	  types of NO SQL:
+      
+	  MongoDB - Document Based
+	  Key value - Redis 
+	  Column based - Casendra
+	  Graph based - Neo4j 
+
+What is Data Base Mnagement System (DBMS)?
+    - It is a software will manage the database
+    - The two important features provided by the DBMS are :
+    
+	1.Security
+	2.Authorization
+	
+	- In DBMS we are stroing the data in a "FILE FORMAT"
+    - To communicate or interact with the DBMS software ,we are using the language called "QUERY LANGUAGE".
+	
+	DBMS - QUERY LANGUAGE 
+	RDBMS - STRUCTURED QUERY LANGUAGE
+
+Types of DBMS?
+    have four types:
+	
+	1. Hierarchial DBMS
+	2. Network DBMS
+    3.Object Oriented DBMS
+    4.Relational DBMS
+
+What is RDBMS?
+
+RDBMS stands for Relational Database Management System.
+
+It is a type of DBMS that stores data in tables consisting of rows and columns and establishes relationships between tables using keys.
+
+Examples: MySQL, PostgreSQL, Oracle Database, Microsoft SQL Server.
+OR
+Relational Database (RDBMS)(Relational):
+	  - Data is stored in table (rows and columns)
+	  - Used for SQL queries
+	  - It follows the relationship using Primary key and Foreign key
+	  
+	  eg: MYSQL, Postgre SQL, Oracle, SQL Server.
+
+What is SQL?
+SQL stands for Structured Query Language.
+
+It is a standard language used to communicate with relational databases and perform operations such as creating, retrieving, inserting, updating and deleting data.
+SELECT * FROM employees;
+
+What is MySQL?
+MySQL is an open-source Relational Database Management System that uses SQL to store, manage and retrieve data.
+
+It is widely used in web applications and software development.
+
+What is NoSQL?
+NoSQL commonly stands for Not Only SQL.
+
+It refers to a category of databases that primarily use non-relational data models, such as documents, key-value pairs, graphs and wide-column structures.
+
+Examples: MongoDB, Redis, Cassandra, Neo4j.
+
+What is PL/SQL?
+PL/SQL stands for Procedural Language/SQL.
+
+It is Oracle's procedural extension of SQL that combines SQL statements with programming features such as variables, loops, conditions and exception handling.
+
+It is used to develop stored procedures, functions and triggers.
+
+What is PostgreSQL?
+PostgreSQL is an open-source object-relational database management system that supports SQL and advanced database features such as transactions, constraints, JSON and stored functions.
+
+What is Oracle Database?
+Oracle Database is a relational database management system developed by Oracle Corporation.
+
+It supports SQL and PL/SQL and is widely used in enterprise applications.
+
+What is SQLite?
+SQLite is a lightweight, serverless relational database engine that stores a database in a file without requiring a separate database server.
+
+It is commonly used in mobile applications, embedded systems and software testing.
+
+What is PL/pgSQL?
+PL/pgSQL stands for Procedural Language/PostgreSQL.
+
+It is a procedural language used in PostgreSQL that supports variables, loops, conditions, functions and exception handling.
+
+
+
+
+
+The most intrview common questions in SQL :
+
+* ACID PROPERTIES
+* CAP THEOREM
+
+
+* ACID PROPERTIES :
+
+Responsbility	:
+		
+Atomicity		=	Transaction Manager
+Consistency		=	Application programmer
+Isolation		=	Concurrency Control Manager
+Durability		=	Recovery Manager
+
+Transactional DataBase Follows the ACID Properties :
+
+		A 	=	Atomicity
+
+				Entire transaction takes place at once,there is no midway,either success or failure
+				It is also called as Transaction Manager
+
+				Ex : Atm Transations
+				
+		C  	=	Consistency
+					
+				Data should be consistent before and after the transaction
+				It is also called as Application Manager
+				
+				For Example	:	A is sending 100 amount to B 
+				success = if the transaction success 100 debited in A and 100 is credited in B (Consistent)
+				failed 	= if the transaction failed 100 debited in A and 100 is not credited in B (In Consistent)
+				
+				success	= commit will happen
+				failure	= roll back will happen
+				
+		I 	=	Isolation 
+
+				multiple transaction will excute without impacting each other
+				It is also called as Concurrency Control Manager
+				
+				For Example :  A is writing the query , B is reading the query and C is Writing the query
+							   A,B,C are not impacting with each other
+				
+		D   =  Durability 
+
+				Durability came from presistence and committed delta log file
+				It is also called as Recovery Manager
+
+
+
+* CAP THEOREM
+
+CAP Theorem	:
+				There is no database as such which can provide all three properties at once
+				Only two can be achived
+
+C	=	Consistency
+A 	=	Avaliablity (DB can easily and quickly UP , It will not take too much time)
+P   = 	Partition tolerance (distibution)
+
+						     C
+					  MYSQL	    / \   Hbase,Mongo
+						   /   \
+						  A-----P
+
+					Cassandra,scyllaDB
+
+
+
+Consistency		=	Data should be consistent before and after the transaction
+					Data is the same across the cluster , So you can read data from any node and get same data
+
+Avaliablity		=	Cluster has Ability to access , even if a node goes down in the cluster 
+
+Partition		=	Cluster has Ability to function , even if there is a communication break between two node
+
+
+C A 	=	Structured Data Base
+A P 	=	Cassandra
+C P 	=	Mongo DB , HBase
+
+# Note
+(C P is top --> Mango tree)
+
+
